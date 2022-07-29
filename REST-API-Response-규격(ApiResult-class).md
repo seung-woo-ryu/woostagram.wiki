@@ -9,5 +9,5 @@
 
 <img width="389" alt="Screen Shot 2022-07-29 at 2 22 22 PM" src="https://user-images.githubusercontent.com/37530565/181688281-c2922662-974a-439e-a7ec-9a7d4d3ba8f5.png">
 
-# 주의
-- 리스트
+### * response에는 null이 아닌 빈 리스트가 들어간다.
+### * error는 null이 들어갈 수 있다.
