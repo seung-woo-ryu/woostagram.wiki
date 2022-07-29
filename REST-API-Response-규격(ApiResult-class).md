@@ -7,5 +7,7 @@
 
 ### 실패 예시(Get user?id=tmddn645&pw=1234)
 
-<img width="832" alt="Screen Shot 2022-07-23 at 8 53 34 PM" src="https://user-images.githubusercontent.com/37530565/180603747-17c30d1e-eb93-4265-b0fd-4931ee379252.png">
+<img width="389" alt="Screen Shot 2022-07-29 at 2 22 22 PM" src="https://user-images.githubusercontent.com/37530565/181688281-c2922662-974a-439e-a7ec-9a7d4d3ba8f5.png">
 
+# 주의
+- 리스트
